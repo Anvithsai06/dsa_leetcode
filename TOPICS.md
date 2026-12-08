@@ -2,19 +2,21 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (5)
+## Array (6)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Two Pointers (3)
+## Two Pointers (4)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Binary Search Tree (2)
 
@@ -26,6 +28,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
+## Sorting (2)
+
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+
 ## Tree (2)
 
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
@@ -34,6 +41,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Bubble Sort (1)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+
+## Greedy (1)
+
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Heap (Priority Queue) (1)
 
@@ -71,10 +82,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Sorting (1)
-
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-
 ## Stack (1)
 
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+
+## Timsort (1)
+
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
