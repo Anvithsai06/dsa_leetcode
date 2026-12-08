@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 4 | 95 |
-| Medium | 4 | 61 |
+| Medium | 5 | 62 |
 | Hard | 0 | 4 |
-| **Total** | **8** | **160** |
+| **Total** | **9** | **161** |
 
-8 problem(s), 8 solution file(s) in this repository.
+9 problem(s), 9 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
 > 152 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-0
 
 | Language | Files |
 |----------|------:|
-| Python3 | 8 |
+| Python3 | 9 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -34,7 +34,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Python3 | [folder](Easy/3364-minimum-positive-sum-subarray/) |
 
-### Medium (4)
+### Medium (5)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -42,5 +42,6 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python3 | [folder](Medium/0143-reorder-list/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
+| 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
 
 <!-- LEETCODE-SYNC-END -->
