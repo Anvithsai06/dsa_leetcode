@@ -2,6 +2,16 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
+## Two Pointers (7)
+
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #443 [String Compression](Medium/0443-string-compression/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+
 ## Array (6)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -11,14 +21,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Two Pointers (6)
+## String (3)
 
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #443 [String Compression](Medium/0443-string-compression/) - Medium
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Binary Search Tree (2)
 
@@ -48,11 +55,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Stack (2)
 
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-
-## String (2)
-
-- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 
 ## Tree (2)
