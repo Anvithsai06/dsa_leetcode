@@ -21,11 +21,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## String (3)
+## String (4)
 
 - #443 [String Compression](Medium/0443-string-compression/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+
+## Sorting (3)
+
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Binary Search Tree (2)
 
@@ -42,15 +49,15 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
+## Heap (Priority Queue) (2)
+
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
+
 ## Simulation (2)
 
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
-
-## Sorting (2)
-
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Stack (2)
 
@@ -66,9 +73,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 
-## Heap (Priority Queue) (1)
+## Bucket Sort (1)
 
-- #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+
+## Counting (1)
+
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+
+## Hash Table (1)
+
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 
 ## Linked List (1)
 
