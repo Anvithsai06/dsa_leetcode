@@ -6,29 +6,30 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 4 | 95 |
+| Easy | 5 | 96 |
 | Medium | 5 | 62 |
 | Hard | 0 | 4 |
-| **Total** | **9** | **161** |
+| **Total** | **10** | **162** |
 
-9 problem(s), 9 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
+10 problem(s), 10 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-09).
 > 152 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 9 |
+| Python3 | 10 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-### Easy (4)
+### Easy (5)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
+| 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Python3 | [folder](Easy/0680-valid-palindrome-ii/) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python3 | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Python3 | [folder](Easy/1046-last-stone-weight/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
