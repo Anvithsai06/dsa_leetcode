@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 6 | 97 |
+| Easy | 7 | 98 |
 | Medium | 7 | 64 |
 | Hard | 0 | 4 |
-| **Total** | **13** | **165** |
+| **Total** | **14** | **166** |
 
-13 problem(s), 13 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-09).
+14 problem(s), 14 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-10).
 > 152 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 13 |
+| Python3 | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-### Easy (6)
+### Easy (7)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -33,6 +33,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python3 | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python3 | [folder](Easy/0844-backspace-string-compare/) |
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Python3 | [folder](Easy/1046-last-stone-weight/) |
+| 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Python3 | [folder](Easy/1876-substrings-of-size-three-with-distinct-characters/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Python3 | [folder](Easy/3364-minimum-positive-sum-subarray/) |
 
