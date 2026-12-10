@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Two Pointers (8)
+## Two Pointers (9)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
@@ -12,6 +12,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
 ## Array (6)
 
@@ -30,11 +31,23 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 
+## Linked List (3)
+
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
+
 ## Sorting (3)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+
+## Stack (3)
+
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
 ## Binary Search Tree (2)
 
@@ -66,11 +79,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 
-## Linked List (2)
-
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-
 ## Simulation (2)
 
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
@@ -80,11 +88,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
-
-## Stack (2)
-
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 
 ## Tree (2)
 
