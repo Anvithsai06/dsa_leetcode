@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Two Pointers (7)
+## Two Pointers (8)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
@@ -11,6 +11,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 
 ## Array (6)
 
@@ -65,6 +66,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 
+## Linked List (2)
+
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+
 ## Simulation (2)
 
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
@@ -92,10 +98,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Bucket Sort (1)
 
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-
-## Linked List (1)
-
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 
 ## Math (1)
 
