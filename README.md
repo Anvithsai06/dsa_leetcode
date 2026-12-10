@@ -19,8 +19,8 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 14 |
-| Python | 2 |
+| Python3 | 15 |
+| Python | 1 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -50,6 +50,6 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
-| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Python | [folder](Medium/2130-maximum-twin-sum-of-a-linked-list/) |
+| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Python3 | [folder](Medium/2130-maximum-twin-sum-of-a-linked-list/) |
 
 <!-- LEETCODE-SYNC-END -->
