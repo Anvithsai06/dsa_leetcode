@@ -21,12 +21,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## String (4)
+## String (5)
 
 - #443 [String Compression](Medium/0443-string-compression/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 
 ## Sorting (3)
 
@@ -44,10 +45,20 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
+## Counting (2)
+
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
+
 ## Greedy (2)
 
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+
+## Hash Table (2)
+
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 
 ## Heap (Priority Queue) (2)
 
@@ -58,6 +69,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
+
+## Sliding Window (2)
+
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
+- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
 ## Stack (2)
 
@@ -74,14 +90,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 
 ## Bucket Sort (1)
-
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-
-## Counting (1)
-
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-
-## Hash Table (1)
 
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 
@@ -108,10 +116,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Recursion (1)
 
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-
-## Sliding Window (1)
-
-- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
 ## Timsort (1)
 
