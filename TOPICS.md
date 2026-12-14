@@ -14,6 +14,16 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
+## String (7)
+
+- #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
+- #443 [String Compression](Medium/0443-string-compression/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
 ## Array (6)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -22,15 +32,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
-
-## String (6)
-
-- #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
-- #443 [String Compression](Medium/0443-string-compression/) - Medium
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 
 ## Linked List (4)
 
@@ -99,6 +100,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
+
+## Backtracking (1)
+
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
+## Bit Manipulation (1)
+
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 
 ## Breadth-First Search (1)
 
