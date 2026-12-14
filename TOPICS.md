@@ -2,8 +2,9 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Two Pointers (9)
+## Two Pointers (10)
 
+- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
@@ -33,8 +34,9 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Linked List (4)
+## Linked List (5)
 
+- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
 - #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
