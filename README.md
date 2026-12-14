@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 7 | 101 |
+| Easy | 8 | 102 |
 | Medium | 11 | 68 |
 | Hard | 0 | 4 |
-| **Total** | **18** | **173** |
+| **Total** | **19** | **174** |
 
-18 problem(s), 18 solution file(s) in this repository.
+19 problem(s), 19 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-14).
 > 155 solved problem(s) are not in this repository yet.
 
@@ -19,17 +19,18 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 17 |
+| Python3 | 18 |
 | Python | 1 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-### Easy (7)
+### Easy (8)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
+| 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Python3 | [folder](Easy/0111-minimum-depth-of-binary-tree/) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Python3 | [folder](Easy/0680-valid-palindrome-ii/) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python3 | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python3 | [folder](Easy/0844-backspace-string-compare/) |
