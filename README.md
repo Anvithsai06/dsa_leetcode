@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 8 | 102 |
-| Medium | 12 | 69 |
+| Medium | 13 | 70 |
 | Hard | 0 | 4 |
-| **Total** | **20** | **175** |
+| **Total** | **21** | **176** |
 
-20 problem(s), 20 solution file(s) in this repository.
+21 problem(s), 21 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-14).
 > 155 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 19 |
+| Python3 | 20 |
 | Python | 1 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -39,10 +39,11 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Python3 | [folder](Easy/3364-minimum-positive-sum-subarray/) |
 
-### Medium (12)
+### Medium (13)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Python3 | [folder](Medium/0019-remove-nth-node-from-end-of-list/) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python3 | [folder](Medium/0075-sort-colors/) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python3 | [folder](Medium/0143-reorder-list/) |
