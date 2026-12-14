@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 7 | 98 |
-| Medium | 10 | 66 |
+| Easy | 7 | 101 |
+| Medium | 11 | 68 |
 | Hard | 0 | 4 |
-| **Total** | **17** | **168** |
+| **Total** | **18** | **173** |
 
-17 problem(s), 17 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-10).
-> 151 solved problem(s) are not in this repository yet.
+18 problem(s), 18 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-14).
+> 155 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 16 |
+| Python3 | 17 |
 | Python | 1 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -38,7 +38,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Python3 | [folder](Easy/3364-minimum-positive-sum-subarray/) |
 
-### Medium (10)
+### Medium (11)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -46,6 +46,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python3 | [folder](Medium/0143-reorder-list/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python3 | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python3 | [folder](Medium/0443-string-compression/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python3 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
