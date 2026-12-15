@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 103 | 103 |
+| Easy | 104 | 104 |
 | Medium | 71 | 71 |
 | Hard | 4 | 4 |
-| **Total** | **178** | **178** |
+| **Total** | **179** | **179** |
 
-178 problem(s), 178 solution file(s) in this repository.
+179 problem(s), 179 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 164 |
+| Python3 | 165 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (103)</summary>
+<details><summary><b>Easy</b> (104)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -54,6 +54,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Python3 | [folder](Easy/0145-binary-tree-postorder-traversal/) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Python3 | [folder](Easy/0169-majority-element/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Python3 | [folder](Easy/0217-contains-duplicate/) |
+| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Python3 | [folder](Easy/0226-invert-binary-tree/) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Python | [folder](Easy/0231-power-of-two/) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Python3 | [folder](Easy/0232-implement-queue-using-stacks/) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Python3 | [folder](Easy/0242-valid-anagram/) |
