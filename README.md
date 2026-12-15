@@ -6,14 +6,13 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 102 | 103 |
-| Medium | 71 | 75 |
+| Easy | 102 | 102 |
+| Medium | 71 | 71 |
 | Hard | 4 | 4 |
-| **Total** | **177** | **182** |
+| **Total** | **177** | **177** |
 
 177 problem(s), 177 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
-> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
