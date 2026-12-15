@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 105 | 105 |
+| Easy | 106 | 106 |
 | Medium | 71 | 71 |
 | Hard | 4 | 4 |
-| **Total** | **180** | **180** |
+| **Total** | **181** | **181** |
 
-180 problem(s), 180 solution file(s) in this repository.
+181 problem(s), 181 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 166 |
+| Python3 | 167 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (105)</summary>
+<details><summary><b>Easy</b> (106)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -86,6 +86,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python3 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Python3 | [folder](Easy/0896-monotonic-array/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python3 | [folder](Easy/0905-sort-array-by-parity/) |
+| 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | Python3 | [folder](Easy/0965-univalued-binary-tree/) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python3 | [folder](Easy/1021-remove-outermost-parentheses/) |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Python3 | [folder](Easy/1025-divisor-game/) |
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Python3 | [folder](Easy/1046-last-stone-weight/) |
