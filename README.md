@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 102 | 103 |
-| Medium | 70 | 74 |
+| Medium | 71 | 75 |
 | Hard | 4 | 4 |
-| **Total** | **176** | **181** |
+| **Total** | **177** | **182** |
 
-176 problem(s), 176 solution file(s) in this repository.
+177 problem(s), 177 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 > 5 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 162 |
+| Python3 | 163 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (70)</summary>
+<details><summary><b>Medium</b> (71)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -179,6 +179,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python3 | [folder](Medium/0443-string-compression/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python3 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | Python3 | [folder](Medium/0486-predict-the-winner/) |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Python3 | [folder](Medium/0647-palindromic-substrings/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python3 | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python3 | [folder](Medium/0739-daily-temperatures/) |
