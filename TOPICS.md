@@ -141,7 +141,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Math (51)
+## Math (52)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -182,6 +182,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
 - #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
+- #2235 [Add Two Integers](Easy/2235-add-two-integers/) - Easy
 - #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
 - #2520 [Count the Digits That Divide a Number](Easy/2520-count-the-digits-that-divide-a-number/) - Easy
 - #2729 [Check if The Number is Fascinating](Easy/2729-check-if-the-number-is-fascinating/) - Easy
