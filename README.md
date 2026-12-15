@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 102 | 102 |
+| Easy | 103 | 103 |
 | Medium | 71 | 71 |
 | Hard | 4 | 4 |
-| **Total** | **177** | **177** |
+| **Total** | **178** | **178** |
 
-177 problem(s), 177 solution file(s) in this repository.
+178 problem(s), 178 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 163 |
+| Python3 | 164 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (102)</summary>
+<details><summary><b>Easy</b> (103)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -110,6 +110,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python3 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
 | 2176 | [Count Equal and Divisible Pairs in an Array](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/) | Python3 | [folder](Easy/2176-count-equal-and-divisible-pairs-in-an-array/) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Python | [folder](Easy/2235-add-two-integers/) |
+| 2236 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | Python3 | [folder](Easy/2236-root-equals-sum-of-children/) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Python3 | [folder](Easy/2278-percentage-of-letter-in-string/) |
 | 2315 | [Count Asterisks](https://leetcode.com/problems/count-asterisks/) | Python3 | [folder](Easy/2315-count-asterisks/) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Python3 | [folder](Easy/2520-count-the-digits-that-divide-a-number/) |
