@@ -1,28 +1,21 @@
 # Definition for singly-linked list.
-# class ListNode(object):
+# class ListNode:
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-class Solution(object):
-    def deleteMiddle(self, head):
-        """
-        :type head: Optional[ListNode]
-        :rtype: Optional[ListNode]
-        """
+class Solution:
+    def deleteMiddle(self, head: ListNode | None) -> ListNode | None:
+        prev=None
         temp=head
         c=0
         while temp:
-            c+=1
             temp=temp.next
-        c=c/2
+            c+=1
+        mid=c//2
         temp=head
-        prev=None
-        while c and temp:
+        for i in range(mid):
             prev=temp
             temp=temp.next
-            c-=1
-        if prev is not None:
+        if prev:
             prev.next=temp.next
-        else:
-            return head.next
-        return head
+            return head
