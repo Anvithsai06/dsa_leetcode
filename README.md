@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 107 | 108 |
+| Easy | 108 | 109 |
 | Medium | 72 | 72 |
 | Hard | 4 | 4 |
-| **Total** | **183** | **184** |
+| **Total** | **184** | **185** |
 
-183 problem(s), 183 solution file(s) in this repository.
+184 problem(s), 184 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,14 +19,14 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 169 |
+| Python3 | 170 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (107)</summary>
+<details><summary><b>Easy</b> (108)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -69,6 +69,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python3 | [folder](Easy/0344-reverse-string/) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Python3 | [folder](Easy/0387-first-unique-character-in-a-string/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python3 | [folder](Easy/0392-is-subsequence/) |
+| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Python3 | [folder](Easy/0404-sum-of-left-leaves/) |
 | 405 | [Convert a Number to Hexadecimal](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | Python3 | [folder](Easy/0405-convert-a-number-to-hexadecimal/) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Python3 | [folder](Easy/0412-fizz-buzz/) |
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Python3 | [folder](Easy/0415-add-strings/) |
