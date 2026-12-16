@@ -6,19 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 106 | 106 |
-| Medium | 71 | 71 |
+| Easy | 106 | 107 |
+| Medium | 72 | 72 |
 | Hard | 4 | 4 |
-| **Total** | **181** | **181** |
+| **Total** | **182** | **183** |
 
-181 problem(s), 181 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
+182 problem(s), 182 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 167 |
+| Python3 | 168 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -138,7 +139,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (71)</summary>
+<details><summary><b>Medium</b> (72)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -163,6 +164,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python3 | [folder](Medium/0075-sort-colors/) |
 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | Python3 | [folder](Medium/0089-gray-code/) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | [folder](Medium/0092-reverse-linked-list-ii/) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Python3 | [folder](Medium/0098-validate-binary-search-tree/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python3 | [folder](Medium/0143-reorder-list/) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Python3 | [folder](Medium/0150-evaluate-reverse-polish-notation/) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Python3 | [folder](Medium/0151-reverse-words-in-a-string/) |
