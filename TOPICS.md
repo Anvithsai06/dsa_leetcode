@@ -635,6 +635,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
+## Graph Theory (2)
+
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
+
 ## Impartial Game (2)
 
 - #292 [Nim Game](Easy/0292-nim-game/) - Easy
@@ -671,10 +676,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Euclidean Algorithm (1)
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
-
-## Graph Theory (1)
-
-- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
 ## Greatest Common Divisor (1)
 
