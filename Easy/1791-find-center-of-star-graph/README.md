@@ -8,7 +8,7 @@
 
 | Language | File | Runtime | Memory |
 |----------|------|---------|--------|
-| Python3 | [solution.py](solution.py) | 97 ms | 52.9 MB |
+| Python3 | [solution.py](solution.py) | 55 ms | 52.7 MB |
 
 ## Topics
 
