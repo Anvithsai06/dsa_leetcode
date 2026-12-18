@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 111 | 112 |
+| Easy | 112 | 113 |
 | Medium | 72 | 72 |
 | Hard | 4 | 4 |
-| **Total** | **187** | **188** |
+| **Total** | **188** | **189** |
 
-187 problem(s), 187 solution file(s) in this repository.
+188 problem(s), 188 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,14 +19,14 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 173 |
+| Python3 | 174 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (111)</summary>
+<details><summary><b>Easy</b> (112)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -99,6 +99,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Python3 | [folder](Easy/1189-maximum-number-of-balloons/) |
 | 1317 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Python3 | [folder](Easy/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Python3 | [folder](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) |
+| 1436 | [Destination City](https://leetcode.com/problems/destination-city/) | Python3 | [folder](Easy/1436-destination-city/) |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Python3 | [folder](Easy/1464-maximum-product-of-two-elements-in-an-array/) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Python3 | [folder](Easy/1470-shuffle-the-array/) |
 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Python3 | [folder](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) |
