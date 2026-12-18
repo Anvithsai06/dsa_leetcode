@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (76)
+## Array (77)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -49,6 +49,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #896 [Monotonic Array](Easy/0896-monotonic-array/) - Easy
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 - #1051 [Height Checker](Easy/1051-height-checker/) - Easy
 - #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
@@ -197,7 +198,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3756 [Concatenate Non-Zero Digits and Multiply by Sum II](Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Hash Table (29)
+## Hash Table (30)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -214,6 +215,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
@@ -563,6 +565,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 
+## Graph Theory (4)
+
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
+
 ## Matrix (4)
 
 - #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
@@ -595,12 +604,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
 - #3499 [Maximize Active Section with Trade I](Medium/3499-maximize-active-section-with-trade-i/) - Medium
-
-## Graph Theory (3)
-
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
 ## Number Theory (3)
 
