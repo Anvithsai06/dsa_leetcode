@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 113 | 114 |
-| Medium | 72 | 72 |
+| Medium | 73 | 73 |
 | Hard | 4 | 4 |
-| **Total** | **189** | **190** |
+| **Total** | **190** | **191** |
 
-189 problem(s), 189 solution file(s) in this repository.
+190 problem(s), 190 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 175 |
+| Python3 | 176 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -146,7 +146,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (72)</summary>
+<details><summary><b>Medium</b> (73)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -207,6 +207,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Python3 | [folder](Medium/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) |
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python3 | [folder](Medium/1441-build-an-array-with-stack-operations/) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Python3 | [folder](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) |
+| 1557 | [Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/) | Python3 | [folder](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python3 | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Python3 | [folder](Medium/2029-stone-game-ix/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
