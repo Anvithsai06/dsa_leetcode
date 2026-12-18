@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 113 | 114 |
-| Medium | 73 | 73 |
+| Medium | 74 | 74 |
 | Hard | 4 | 4 |
-| **Total** | **190** | **191** |
+| **Total** | **191** | **192** |
 
-190 problem(s), 190 solution file(s) in this repository.
+191 problem(s), 191 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 176 |
+| Python3 | 177 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -146,7 +146,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (73)</summary>
+<details><summary><b>Medium</b> (74)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -196,6 +196,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python3 | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python3 | [folder](Medium/0739-daily-temperatures/) |
 | 779 | [K-th Symbol in Grammar](https://leetcode.com/problems/k-th-symbol-in-grammar/) | Python | [folder](Medium/0779-k-th-symbol-in-grammar/) |
+| 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python3 | [folder](Medium/0841-keys-and-rooms/) |
 | 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Python3 | [folder](Medium/0877-stone-game/) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Python3 | [folder](Medium/0921-minimum-add-to-make-parentheses-valid/) |
