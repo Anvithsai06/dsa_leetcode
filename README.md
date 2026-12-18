@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 112 | 113 |
+| Easy | 113 | 114 |
 | Medium | 72 | 72 |
 | Hard | 4 | 4 |
-| **Total** | **188** | **189** |
+| **Total** | **189** | **190** |
 
-188 problem(s), 188 solution file(s) in this repository.
+189 problem(s), 189 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,14 +19,14 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 174 |
+| Python3 | 175 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (112)</summary>
+<details><summary><b>Easy</b> (113)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -125,6 +125,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2315 | [Count Asterisks](https://leetcode.com/problems/count-asterisks/) | Python3 | [folder](Easy/2315-count-asterisks/) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Python3 | [folder](Easy/2520-count-the-digits-that-divide-a-number/) |
 | 2729 | [Check if The Number is Fascinating](https://leetcode.com/problems/check-if-the-number-is-fascinating/) | Python3 | [folder](Easy/2729-check-if-the-number-is-fascinating/) |
+| 2923 | [Find Champion I](https://leetcode.com/problems/find-champion-i/) | Python3 | [folder](Easy/2923-find-champion-i/) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Python3 | [folder](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
 | 3014 | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | Python3 | [folder](Easy/3014-minimum-number-of-pushes-to-type-word-i/) |
 | 3069 | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Python3 | [folder](Easy/3069-distribute-elements-into-two-arrays-i/) |
