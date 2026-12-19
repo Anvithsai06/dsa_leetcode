@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 113 | 114 |
+| Easy | 114 | 115 |
 | Medium | 75 | 75 |
 | Hard | 4 | 4 |
-| **Total** | **192** | **193** |
+| **Total** | **193** | **194** |
 
-192 problem(s), 192 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
+193 problem(s), 193 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 178 |
+| Python3 | 179 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (113)</summary>
+<details><summary><b>Easy</b> (114)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -34,6 +34,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Python | [folder](Easy/0009-palindrome-number/) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Python3 | [folder](Easy/0014-longest-common-prefix/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Python3 | [folder](Easy/0020-valid-parentheses/) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Python3 | [folder](Easy/0021-merge-two-sorted-lists/) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Python3 | [folder](Easy/0027-remove-element/) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Python | [folder](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Python3 | [folder](Easy/0035-search-insert-position/) |
