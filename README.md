@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 114 | 115 |
-| Medium | 75 | 75 |
+| Medium | 76 | 76 |
 | Hard | 4 | 4 |
-| **Total** | **193** | **194** |
+| **Total** | **194** | **195** |
 
-193 problem(s), 193 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
+194 problem(s), 194 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-20).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 179 |
+| Python3 | 180 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -147,7 +147,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (75)</summary>
+<details><summary><b>Medium</b> (76)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -214,6 +214,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python3 | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Python3 | [folder](Medium/2029-stone-game-ix/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Python3 | [folder](Medium/2104-sum-of-subarray-ranges/) |
 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Python3 | [folder](Medium/2130-maximum-twin-sum-of-a-linked-list/) |
 | 2442 | [Count Number of Distinct Integers After Reverse Operations](https://leetcode.com/problems/count-number-of-distinct-integers-after-reverse-operations/) | Python3 | [folder](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) |
 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | Python3 | [folder](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) |
