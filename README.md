@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 114 | 115 |
+| Easy | 115 | 116 |
 | Medium | 79 | 79 |
 | Hard | 4 | 4 |
-| **Total** | **197** | **198** |
+| **Total** | **198** | **199** |
 
-197 problem(s), 197 solution file(s) in this repository.
+198 problem(s), 198 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,14 +19,14 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 183 |
+| Python3 | 184 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (114)</summary>
+<details><summary><b>Easy</b> (115)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -56,6 +56,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Python3 | [folder](Easy/0144-binary-tree-preorder-traversal/) |
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Python3 | [folder](Easy/0145-binary-tree-postorder-traversal/) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Python3 | [folder](Easy/0169-majority-element/) |
+| 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Python3 | [folder](Easy/0203-remove-linked-list-elements/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Python3 | [folder](Easy/0217-contains-duplicate/) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Python3 | [folder](Easy/0226-invert-binary-tree/) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Python | [folder](Easy/0231-power-of-two/) |
