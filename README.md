@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 114 | 115 |
-| Medium | 77 | 77 |
+| Medium | 78 | 78 |
 | Hard | 4 | 4 |
-| **Total** | **195** | **196** |
+| **Total** | **196** | **197** |
 
-195 problem(s), 195 solution file(s) in this repository.
+196 problem(s), 196 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 181 |
+| Python3 | 182 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -147,7 +147,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (77)</summary>
+<details><summary><b>Medium</b> (78)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -183,6 +183,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python3 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
+| 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Python3 | [folder](Medium/0210-course-schedule-ii/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python3 | [folder](Medium/0238-product-of-array-except-self/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python3 | [folder](Medium/0287-find-the-duplicate-number/) |
