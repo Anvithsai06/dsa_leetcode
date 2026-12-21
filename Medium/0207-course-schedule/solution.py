@@ -11,6 +11,8 @@ class Solution:
         for i in d:
             if d[i]==0:
                 q.append(i)
+        if len(q)<=0:
+            return False
         while q:
             data=q.pop(0)
             ans.append(data)
