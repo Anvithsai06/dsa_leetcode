@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 114 | 115 |
-| Medium | 76 | 76 |
+| Medium | 77 | 77 |
 | Hard | 4 | 4 |
-| **Total** | **194** | **195** |
+| **Total** | **195** | **196** |
 
-194 problem(s), 194 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-20).
+195 problem(s), 195 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 180 |
+| Python3 | 181 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -147,7 +147,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (76)</summary>
+<details><summary><b>Medium</b> (77)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -181,6 +181,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Python3 | [folder](Medium/0167-two-sum-ii-input-array-is-sorted/) |
 | 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Python3 | [folder](Medium/0179-largest-number/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python3 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python3 | [folder](Medium/0238-product-of-array-except-self/) |
