@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 114 | 115 |
-| Medium | 78 | 78 |
+| Medium | 79 | 79 |
 | Hard | 4 | 4 |
-| **Total** | **196** | **197** |
+| **Total** | **197** | **198** |
 
-196 problem(s), 196 solution file(s) in this repository.
+197 problem(s), 197 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 182 |
+| Python3 | 183 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -147,7 +147,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (78)</summary>
+<details><summary><b>Medium</b> (79)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -200,6 +200,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python3 | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python3 | [folder](Medium/0739-daily-temperatures/) |
 | 779 | [K-th Symbol in Grammar](https://leetcode.com/problems/k-th-symbol-in-grammar/) | Python | [folder](Medium/0779-k-th-symbol-in-grammar/) |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python3 | [folder](Medium/0802-find-eventual-safe-states/) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python3 | [folder](Medium/0841-keys-and-rooms/) |
 | 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Python3 | [folder](Medium/0877-stone-game/) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
