@@ -320,7 +320,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2104 [Sum of Subarray Ranges](Medium/2104-sum-of-subarray-ranges/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
-## Depth-First Search (16)
+## Depth-First Search (17)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #98 [Validate Binary Search Tree](Medium/0098-validate-binary-search-tree/) - Medium
@@ -331,6 +331,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
 - #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
 - #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
 - #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
 - #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
 - #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
@@ -438,6 +439,21 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 - #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
+## Breadth-First Search (12)
+
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
+- #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
+- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
+- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Dynamic Programming (12)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -452,20 +468,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #877 [Stone Game](Medium/0877-stone-game/) - Medium
 - #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
 - #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
-
-## Breadth-First Search (11)
-
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
-- #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
-- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
-- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
-- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Greedy (11)
 
@@ -520,9 +522,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Graph Theory (8)
+## Graph Theory (9)
 
 - #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
 - #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
@@ -702,6 +705,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 
+## Topological Sort (2)
+
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
+
 ## Boyer–Moore Majority Vote Algorithm (1)
 
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
@@ -761,10 +769,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Timsort (1)
 
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
-
-## Topological Sort (1)
-
-- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
 
 ## Trie (1)
 
