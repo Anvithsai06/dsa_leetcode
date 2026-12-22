@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 115 | 116 |
+| Easy | 116 | 117 |
 | Medium | 80 | 80 |
 | Hard | 4 | 4 |
-| **Total** | **199** | **200** |
+| **Total** | **200** | **201** |
 
-199 problem(s), 199 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
+200 problem(s), 200 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 185 |
+| Python3 | 186 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (115)</summary>
+<details><summary><b>Easy</b> (116)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -137,6 +137,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Python3 | [folder](Easy/3364-minimum-positive-sum-subarray/) |
 | 3471 | [Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | Python3 | [folder](Easy/3471-find-the-largest-almost-missing-integer/) |
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/) | Python | [folder](Easy/3536-maximum-product-of-two-digits/) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Python3 | [folder](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Python3 | [folder](Easy/3622-check-divisibility-by-digit-sum-and-product/) |
 | 3658 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Python3 | [folder](Easy/3658-gcd-of-odd-and-even-sums/) |
 | 3718 | [Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k/) | Python3 | [folder](Easy/3718-smallest-missing-multiple-of-k/) |
