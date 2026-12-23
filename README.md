@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 116 | 117 |
+| Easy | 117 | 118 |
 | Medium | 80 | 80 |
 | Hard | 4 | 4 |
-| **Total** | **200** | **201** |
+| **Total** | **201** | **202** |
 
-200 problem(s), 200 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
+201 problem(s), 201 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-23).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 186 |
+| Python3 | 187 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (116)</summary>
+<details><summary><b>Easy</b> (117)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -56,6 +56,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Python3 | [folder](Easy/0144-binary-tree-preorder-traversal/) |
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Python3 | [folder](Easy/0145-binary-tree-postorder-traversal/) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Python3 | [folder](Easy/0169-majority-element/) |
+| 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Python3 | [folder](Easy/0190-reverse-bits/) |
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Python3 | [folder](Easy/0203-remove-linked-list-elements/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Python3 | [folder](Easy/0217-contains-duplicate/) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Python3 | [folder](Easy/0226-invert-binary-tree/) |
