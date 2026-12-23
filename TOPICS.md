@@ -380,6 +380,23 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #2236 [Root Equals Sum of Children](Easy/2236-root-equals-sum-of-children/) - Easy
 
+## Bit Manipulation (14)
+
+- #29 [Divide Two Integers](Medium/0029-divide-two-integers/) - Medium
+- #89 [Gray Code](Medium/0089-gray-code/) - Medium
+- #136 [Single Number](Easy/0136-single-number/) - Easy
+- #190 [Reverse Bits](Easy/0190-reverse-bits/) - Easy
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #342 [Power of Four](Easy/0342-power-of-four/) - Easy
+- #405 [Convert a Number to Hexadecimal](Easy/0405-convert-a-number-to-hexadecimal/) - Easy
+- #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
+- #1342 [Number of Steps to Reduce a Number to Zero](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+- #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
+- #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
+
 ## Recursion (14)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -396,22 +413,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 - #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
-
-## Bit Manipulation (13)
-
-- #29 [Divide Two Integers](Medium/0029-divide-two-integers/) - Medium
-- #89 [Gray Code](Medium/0089-gray-code/) - Medium
-- #136 [Single Number](Easy/0136-single-number/) - Easy
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-- #342 [Power of Four](Easy/0342-power-of-four/) - Easy
-- #405 [Convert a Number to Hexadecimal](Easy/0405-convert-a-number-to-hexadecimal/) - Easy
-- #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
-- #1342 [Number of Steps to Reduce a Number to Zero](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) - Easy
-- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
-- #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
-- #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
 
 ## Breadth-First Search (13)
 
@@ -555,6 +556,15 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #3756 [Concatenate Non-Zero Digits and Multiply by Sum II](Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) - Medium
 
+## Divide and Conquer (6)
+
+- #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #169 [Majority Element](Easy/0169-majority-element/) - Easy
+- #190 [Reverse Bits](Easy/0190-reverse-bits/) - Easy
+- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
+- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+
 ## Game Theory (6)
 
 - #292 [Nim Game](Easy/0292-nim-game/) - Easy
@@ -581,14 +591,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 - #2104 [Sum of Subarray Ranges](Medium/2104-sum-of-subarray-ranges/) - Medium
-
-## Divide and Conquer (5)
-
-- #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #169 [Majority Element](Easy/0169-majority-element/) - Easy
-- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
-- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
 ## Matrix (5)
 
