@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 117 | 118 |
-| Medium | 80 | 80 |
+| Medium | 81 | 81 |
 | Hard | 4 | 4 |
-| **Total** | **201** | **202** |
+| **Total** | **202** | **203** |
 
-201 problem(s), 201 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-23).
+202 problem(s), 202 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-24).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 187 |
+| Python3 | 188 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -150,7 +150,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (80)</summary>
+<details><summary><b>Medium</b> (81)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -162,6 +162,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Python3 | [folder](Medium/0011-container-with-most-water/) |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Python3 | [folder](Medium/0012-integer-to-roman/) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Python3 | [folder](Medium/0019-remove-nth-node-from-end-of-list/) |
+| 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Python3 | [folder](Medium/0024-swap-nodes-in-pairs/) |
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Python3 | [folder](Medium/0029-divide-two-integers/) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Python3 | [folder](Medium/0033-search-in-rotated-sorted-array/) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Python3 | [folder](Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) |
