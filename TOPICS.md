@@ -362,6 +362,24 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #2236 [Root Equals Sum of Children](Easy/2236-root-equals-sum-of-children/) - Easy
 
+## Recursion (15)
+
+- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
+- #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
+- #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
+- #60 [Permutation Sequence](Hard/0060-permutation-sequence/) - Hard
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #203 [Remove Linked List Elements](Easy/0203-remove-linked-list-elements/) - Easy
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
+- #342 [Power of Four](Easy/0342-power-of-four/) - Easy
+- #390 [Elimination Game](Medium/0390-elimination-game/) - Medium
+- #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
+
 ## Tree (15)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -397,22 +415,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
 - #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
 
-## Recursion (14)
+## Linked List (14)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
+- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
 - #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
-- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
-- #60 [Permutation Sequence](Hard/0060-permutation-sequence/) - Hard
+- #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
+- #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
+- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #203 [Remove Linked List Elements](Easy/0203-remove-linked-list-elements/) - Easy
-- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
-- #342 [Power of Four](Easy/0342-power-of-four/) - Easy
-- #390 [Elimination Game](Medium/0390-elimination-game/) - Medium
-- #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
+- #328 [Odd Even Linked List](Medium/0328-odd-even-linked-list/) - Medium
+- #707 [Design Linked List](Medium/0707-design-linked-list/) - Medium
+- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
 ## Breadth-First Search (13)
 
@@ -429,22 +447,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-
-## Linked List (13)
-
-- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
-- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
-- #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
-- #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
-- #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
-- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #203 [Remove Linked List Elements](Easy/0203-remove-linked-list-elements/) - Easy
-- #328 [Odd Even Linked List](Medium/0328-odd-even-linked-list/) - Medium
-- #707 [Design Linked List](Medium/0707-design-linked-list/) - Medium
-- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
-- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
 ## Simulation (13)
 
