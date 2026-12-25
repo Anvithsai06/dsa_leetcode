@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 117 | 118 |
-| Medium | 81 | 81 |
+| Medium | 82 | 82 |
 | Hard | 4 | 4 |
-| **Total** | **202** | **203** |
+| **Total** | **203** | **204** |
 
-202 problem(s), 202 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-24).
+203 problem(s), 203 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 188 |
+| Python3 | 189 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -150,7 +150,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (81)</summary>
+<details><summary><b>Medium</b> (82)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -172,6 +172,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Python | [folder](Medium/0050-powx-n/) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python3 | [folder](Medium/0053-maximum-subarray/) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Python3 | [folder](Medium/0057-insert-interval/) |
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Python3 | [folder](Medium/0061-rotate-list/) |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Python3 | [folder](Medium/0072-edit-distance/) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python3 | [folder](Medium/0075-sort-colors/) |
 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | Python3 | [folder](Medium/0089-gray-code/) |
