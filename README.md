@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 117 | 118 |
+| Easy | 118 | 119 |
 | Medium | 82 | 82 |
 | Hard | 4 | 4 |
-| **Total** | **203** | **204** |
+| **Total** | **204** | **205** |
 
-203 problem(s), 203 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
+204 problem(s), 204 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 189 |
+| Python3 | 190 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (117)</summary>
+<details><summary><b>Easy</b> (118)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -145,6 +145,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Python3 | [folder](Easy/3731-find-missing-elements/) |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Python3 | [folder](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) |
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Python3 | [folder](Easy/3838-weighted-word-mapping/) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Python3 | [folder](Easy/3842-toggle-light-bulbs/) |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | Python3 | [folder](Easy/3856-trim-trailing-vowels/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python3 | [folder](Easy/3875-construct-uniform-parity-array-i/) |
 
