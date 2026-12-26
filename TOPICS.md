@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (80)
+## Array (81)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -83,6 +83,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
 ## String (60)
@@ -203,7 +204,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3756 [Concatenate Non-Zero Digits and Multiply by Sum II](Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Hash Table (32)
+## Hash Table (33)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -237,6 +238,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3718 [Smallest Missing Multiple of K](Easy/3718-smallest-missing-multiple-of-k/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
 ## Two Pointers (28)
 
@@ -269,7 +271,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Sorting (25)
+## Sorting (26)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -296,6 +298,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3536 [Maximum Product of Two Digits](Easy/3536-maximum-product-of-two-digits/) - Easy
 - #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
 ## Stack (24)
 
@@ -434,6 +437,23 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
 - #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
 
+## Simulation (14)
+
+- #258 [Add Digits](Easy/0258-add-digits/) - Easy
+- #412 [Fizz Buzz](Easy/0412-fizz-buzz/) - Easy
+- #415 [Add Strings](Easy/0415-add-strings/) - Easy
+- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
+- #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
+- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
+- #1929 [Concatenation of Array](Easy/1929-concatenation-of-array/) - Easy
+- #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
+- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
+- #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
+- #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
+
 ## Breadth-First Search (13)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -449,22 +469,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-
-## Simulation (13)
-
-- #258 [Add Digits](Easy/0258-add-digits/) - Easy
-- #412 [Fizz Buzz](Easy/0412-fizz-buzz/) - Easy
-- #415 [Add Strings](Easy/0415-add-strings/) - Easy
-- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
-- #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
-- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
-- #1929 [Concatenation of Array](Easy/1929-concatenation-of-array/) - Easy
-- #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
-- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
-- #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
-- #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
 ## Binary Search (12)
 
