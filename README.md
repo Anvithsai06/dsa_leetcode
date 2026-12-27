@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 118 | 119 |
+| Easy | 119 | 120 |
 | Medium | 82 | 82 |
 | Hard | 4 | 4 |
-| **Total** | **204** | **205** |
+| **Total** | **205** | **206** |
 
-204 problem(s), 204 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
+205 problem(s), 205 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-27).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 190 |
+| Python3 | 191 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (118)</summary>
+<details><summary><b>Easy</b> (119)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -148,6 +148,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Python3 | [folder](Easy/3842-toggle-light-bulbs/) |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | Python3 | [folder](Easy/3856-trim-trailing-vowels/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python3 | [folder](Easy/3875-construct-uniform-parity-array-i/) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Python3 | [folder](Easy/3894-traffic-signal-color/) |
 
 </details>
 
