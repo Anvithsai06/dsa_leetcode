@@ -86,7 +86,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## String (61)
+## String (62)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -97,6 +97,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #58 [Length of Last Word](Easy/0058-length-of-last-word/) - Easy
+- #71 [Simplify Path](Medium/0071-simplify-path/) - Medium
 - #72 [Edit Distance](Medium/0072-edit-distance/) - Medium
 - #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
 - #151 [Reverse Words in a String](Medium/0151-reverse-words-in-a-string/) - Medium
@@ -302,9 +303,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
-## Stack (24)
+## Stack (25)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
+- #71 [Simplify Path](Medium/0071-simplify-path/) - Medium
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
