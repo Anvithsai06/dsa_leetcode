@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 120 | 121 |
+| Easy | 121 | 122 |
 | Medium | 83 | 83 |
 | Hard | 4 | 4 |
-| **Total** | **207** | **208** |
+| **Total** | **208** | **209** |
 
-207 problem(s), 207 solution file(s) in this repository.
+208 problem(s), 208 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-29).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -21,12 +21,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 |----------|------:|
 | Python3 | 193 |
 | Python | 14 |
+| MySQL | 1 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (120)</summary>
+<details><summary><b>Easy</b> (121)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -81,6 +82,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python3 | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python3 | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python | [folder](Easy/0509-fibonacci-number/) |
+| 596 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | MySQL | [folder](Easy/0596-classes-with-at-least-5-students/) |
 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees/) | Python3 | [folder](Easy/0617-merge-two-binary-trees/) |
 | 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Python3 | [folder](Easy/0628-maximum-product-of-three-numbers/) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python3 | [folder](Easy/0643-maximum-average-subarray-i/) |
