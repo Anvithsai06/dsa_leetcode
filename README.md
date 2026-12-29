@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 119 | 120 |
+| Easy | 120 | 121 |
 | Medium | 83 | 83 |
 | Hard | 4 | 4 |
-| **Total** | **206** | **207** |
+| **Total** | **207** | **208** |
 
-206 problem(s), 206 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-28).
+207 problem(s), 207 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-29).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 192 |
+| Python3 | 193 |
 | Python | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (119)</summary>
+<details><summary><b>Easy</b> (120)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -70,6 +70,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Python | [folder](Easy/0326-power-of-three/) |
 | 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | Python3 | [folder](Easy/0342-power-of-four/) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python3 | [folder](Easy/0344-reverse-string/) |
+| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Python3 | [folder](Easy/0383-ransom-note/) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Python3 | [folder](Easy/0387-first-unique-character-in-a-string/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python3 | [folder](Easy/0392-is-subsequence/) |
 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Python3 | [folder](Easy/0404-sum-of-left-leaves/) |
