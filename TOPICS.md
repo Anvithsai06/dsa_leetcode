@@ -748,6 +748,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
 
+## Database (1)
+
+- #596 [Classes With at Least 5 Students](Easy/0596-classes-with-at-least-5-students/) - Easy
+
 ## Euclidean Algorithm (1)
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
