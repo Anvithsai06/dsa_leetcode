@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 122 | 123 |
-| Medium | 83 | 83 |
+| Medium | 84 | 84 |
 | Hard | 4 | 4 |
-| **Total** | **209** | **210** |
+| **Total** | **210** | **211** |
 
-209 problem(s), 209 solution file(s) in this repository.
+210 problem(s), 210 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-30).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-3
 
 | Language | Files |
 |----------|------:|
-| Python3 | 194 |
+| Python3 | 195 |
 | Python | 14 |
 | MySQL | 1 |
 
@@ -156,7 +156,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (83)</summary>
+<details><summary><b>Medium</b> (84)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -199,6 +199,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python3 | [folder](Medium/0238-product-of-array-except-self/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python3 | [folder](Medium/0287-find-the-duplicate-number/) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Python3 | [folder](Medium/0319-bulb-switcher/) |
 | 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Python3 | [folder](Medium/0328-odd-even-linked-list/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python3 | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 390 | [Elimination Game](https://leetcode.com/problems/elimination-game/) | Python3 | [folder](Medium/0390-elimination-game/) |
