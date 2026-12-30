@@ -154,7 +154,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 - #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## Math (53)
+## Math (54)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -176,6 +176,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
 - #292 [Nim Game](Easy/0292-nim-game/) - Easy
+- #319 [Bulb Switcher](Medium/0319-bulb-switcher/) - Medium
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy
 - #342 [Power of Four](Easy/0342-power-of-four/) - Easy
 - #390 [Elimination Game](Medium/0390-elimination-game/) - Medium
@@ -655,6 +656,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
+## Brainteaser (3)
+
+- #292 [Nim Game](Easy/0292-nim-game/) - Easy
+- #319 [Bulb Switcher](Medium/0319-bulb-switcher/) - Medium
+- #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
+
 ## Enumeration (3)
 
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
@@ -683,11 +690,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #89 [Gray Code](Medium/0089-gray-code/) - Medium
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
-
-## Brainteaser (2)
-
-- #292 [Nim Game](Easy/0292-nim-game/) - Easy
-- #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
 
 ## Bubble Sort (2)
 
